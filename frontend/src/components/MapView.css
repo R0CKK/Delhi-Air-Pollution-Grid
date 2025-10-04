@@ -1,0 +1,59 @@
+.map-container {
+  flex: 1;
+  min-height: 500px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+}
+
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+}
+
+.pollutant-legend {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background: white;
+  padding: 10px;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  z-index: 1000;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  max-width: calc(100% - 20px);
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.8rem;
+}
+
+.legend-color {
+  width: 15px;
+  height: 8px;
+  border-radius: 2px;
+}
+
+.popup-content h4 {
+  margin: 0 0 5px 0;
+  font-size: 1rem;
+}
+
+.popup-content p {
+  margin: 3px 0;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .pollutant-legend {
+    flex-direction: column;
+    gap: 5px;
+    max-width: 200px;
+  }
+}
